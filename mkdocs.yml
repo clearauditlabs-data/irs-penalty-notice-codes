@@ -1,0 +1,6 @@
+site_name: US IRS Penalty Notice Codes & Waiver Rules Reference Dataset (2026)
+site_url: https://taxpenaltyaudit.com/data/irs-penalty-abatement-reference-2026
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
